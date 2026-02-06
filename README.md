@@ -68,4 +68,6 @@ All KPIs are implemented as DAX measures and support filtering by date, region, 
 ## Notes
 The PBIX file is not included due to size and compatibility.
 This repository focuses on showcasing the analytical approach and dashboard design.
+📄 [Download full report (PDF)](./Nordic_Retail_PowerBI_Report.pdf)
+
 
